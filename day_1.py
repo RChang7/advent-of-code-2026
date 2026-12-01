@@ -1,3 +1,5 @@
+# day 1: 28 minutes
+
 # Part 1
 def read_line(filename):
         with open(f"{filename}") as file:
