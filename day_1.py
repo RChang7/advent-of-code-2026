@@ -1,11 +1,9 @@
 # day 1: 28 minutes
+from helper import *
 
 # Part 1
-def read_line(filename):
-        with open(f"{filename}") as file:
-            return file.readlines()
 
-file = read_line(f"data\\day_1.txt")
+file = read_line(f"day_1.txt")
 IDs = {}
 for line in file:
     ID = line[0:-1]
